@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cleaning",
+  "source_file": "SAS_students_project/cleaning.sas",
+  "source_blob_sha": "89538ebc96a62ca83472983a70f18484231a6d4b",
+  "source_commit": "6fe8f9880b602a917ecf8d975e7ad8c84dc19e83",
+  "notes": "Cleaning script (append, recode, merge, formats, cleaned print). Libname path pointed at the bundle dir; PROC IMPORT of the Excel workbook omitted and its Demographics table plus the two background tables supplied as small inline datasets in autoexec.sas."
+}
